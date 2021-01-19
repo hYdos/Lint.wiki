@@ -4,7 +4,7 @@ Lint 2 is a dimension, content and magic mod adding features where we see fit
 
 ## How to get to the frayia dimension
 1. create a "frame like" shape (like the end portal's frame shape) out of coal blocks.
-2. make sure there is dirt under the portal
+2. make sure there are wood logs under the portal
 3. use flint and steel to ignite the portal to allow traveling to the frayia dimension
 
 ## Current Issues
