@@ -18,3 +18,4 @@ They are also pets which is great. and can carry items for you.
 
 ## Birds
 Currently, the Eastern Rosella is the only bird in lint that spawns naturally and will be seen around trees
+Development builds also have Red Tailed Tropicbirds
