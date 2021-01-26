@@ -17,5 +17,6 @@ Yes, we have tiny potatoes. What more could you want. (we are objectively better
 They are also pets which is great. and can carry items for you.
 
 ## Birds
-Currently, the Eastern Rosella is the only bird in lint that spawns naturally and will be seen around trees
-Development builds also have Red Tailed Tropicbirds
+Currently, the Eastern Rosella is the only bird in lint that spawns naturally in release versions and will be seen around trees
+
+Development builds also have Red Tailed Tropicbirds in oceans
