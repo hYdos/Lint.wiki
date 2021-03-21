@@ -22,3 +22,7 @@ Currently, there are two birds that spawn.
 Eastern rosellas spawn in lint’s forests and groves. They will attack tiny potatoes!
 
 Red Tailed Tropicbirds spawn in lint’s oceans and hunt fish
+
+## Wtf is a portal attuner
+
+You can use an item called the Portal Attuner as a fast travel device within fraiya. It *only* works in the Fraiya dimension. Right click on an activated return portal block with the attuner to attune it, and every few minutes (I think 5 mins) you may right click in the air to teleport to that return portal.
